@@ -1,0 +1,17 @@
+# Versões que vão no pacote entregue ao escritório (Python 3.14 embutido, outubro de 2026)
+et_xmlfile==2.0.0
+flatbuffers==25.12.19
+numpy==2.5.3
+onnxruntime==1.30.0
+opencv_python==5.0.0.93
+openpyxl==3.1.5
+packaging==26.3
+pillow==12.3.0
+protobuf==7.36.2
+pyclipper==1.4.0
+pypdfium2==5.14.0
+pyyaml==6.0.3
+rapidocr_onnxruntime==1.2.3
+shapely==2.1.2
+six==1.17.0
+zxing_cpp==3.1.1

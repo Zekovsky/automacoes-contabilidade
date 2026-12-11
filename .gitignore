@@ -1,0 +1,10 @@
+__pycache__/
+config.ini
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.zip
+Dados/
+saida/
+.DS_Store
