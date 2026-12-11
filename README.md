@@ -42,4 +42,4 @@ Python, openpyxl e xlrd (Excel), pypdfium2 (PDF), zxing-cpp (QR fiscal), RapidOC
 
 ## Como foi feito
 
-Projetos desenvolvidos em equipa, com apoio de IA (Claude) na escrita do código. As regras de cada programa foram definidas com quem os usa.
+Desenvolvi os três programas, com apoio de IA (Claude) na escrita do código. Defini as regras de cada um com quem os usa no escritório.
